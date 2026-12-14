@@ -1,0 +1,246 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, maximum-scale=1">
+<title>Wind Turbine Blade Design | Hugo Larios Portfolio</title>
+<link rel="icon" href="favicon.png" type="image/png">
+<link href="css/bootstrap.min.css" rel="stylesheet" type="text/css">
+<link href="css/style.css" rel="stylesheet" type="text/css">
+<link href="css/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="css/animate.css" rel="stylesheet" type="text/css">
+
+<!-- Page-specific styles only. Everything else comes from the shared site CSS. -->
+<style>
+  .project-page .project-intro { max-width: 860px; margin: 0 auto 10px; }
+  .project-page p { max-width: 860px; margin-left: auto; margin-right: auto; line-height: 1.7; }
+  .project-page h3 { margin-top: 40px; }
+  .project-page .project-section { padding: 50px 0 20px; }
+  .project-page .team-line { text-align: center; opacity: .75; margin-bottom: 30px; }
+
+  /* Quick-glance results row */
+  .results-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px 50px; margin: 30px auto 10px; max-width: 900px; text-align: center; }
+  .results-row div { flex: 1 1 180px; }
+  .results-row strong { display: block; font-size: 30px; line-height: 1.2; }
+  .results-row span { font-size: 14px; opacity: .8; }
+
+  /* Figures */
+  .project-figure { max-width: 860px; margin: 35px auto; text-align: center; }
+  .project-figure img { max-width: 100%; height: auto; }
+  .project-figure figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; opacity: .8; }
+
+  /* Visible placeholder so nothing gets forgotten. Delete the .figure-slot div once the <img> is in. */
+  .figure-slot { border: 2px dashed #aaa; padding: 50px 20px; font-size: 14px; line-height: 1.6; }
+
+  .report-link { text-align: center; margin: 40px 0 10px; }
+</style>
+
+<!--[if lt IE 9]>
+    <script src="js/respond-1.1.0.min.js"></script>
+    <script src="js/html5shiv.js"></script>
+    <script src="js/html5element.js"></script>
+<![endif]-->
+</head>
+<body>
+
+<!-- Header (same as index.html; links point back to the main page) -->
+<header id="header_wrapper">
+  <div class="container">
+    <div class="header_box">
+      <div class="logo"><a href="index.html"><img src="img/logo.png" alt="logo"></a></div>
+      <nav class="navbar navbar-inverse" role="navigation">
+        <div class="navbar-header">
+          <button type="button" id="nav-toggle" class="navbar-toggle" data-toggle="collapse" data-target="#main-nav"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+        </div>
+        <div id="main-nav" class="collapse navbar-collapse navStyle">
+          <ul class="nav navbar-nav" id="mainNav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#aboutUs">About Me</a></li>
+            <li><a href="index.html#service">Skills</a></li>
+            <li class="active"><a href="index.html#Portfolio">Projects</a></li>
+            <li><a href="index.html#clients">Experience</a></li>
+            <li><a href="index.html#team">Course Work</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<!-- Title -->
+<section id="hero_section" class="top_cont_outer" style="background-image: url(img/wind_blade_product.jpeg);">
+  <div class="hero_wrapper">
+    <div class="container">
+      <div class="hero_section">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="top_left_cont zoomIn wow animated">
+              <h2>Wind Turbine<br> <strong>Blade Design Project</strong></h2>
+              <div class="underline"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="project-page">
+
+  <!-- Project overview -->
+  <div class="inner_wrapper project-section" id="overview">
+    <div class="container">
+      <h2>Project Overview</h2>
+      <h6 class="project-intro">MAE 4272 | Cornell University | December 2026</h6>
+      <p class="team-line">Team: Hugo Larios, Christopher Miranda Soto, April Wang, Thomas Wells</p>
+
+      <p>Our team was asked to design, 3D print, and test a small three-bladed wind turbine rotor that produces as much
+        power as possible in a realistic wind climate. The wind followed a Weibull distribution (mean speed of 4.59 m/s),
+        and because available power grows with the cube of wind speed, we found that 5.35 m/s contributes the most to the
+        average power. That became our design point, paired with a design tip speed ratio of 5.
+        The blades also had to fit real limits: a 6 in blade length, a 2000 rpm operating limit, a 3.5 N&middot;cm brake
+        torque limit, and the strength of the 3D-printed Accura 25 material.</p>
+
+      <div class="results-row">
+        <div><strong>1.3 W</strong><span>measured at the 5.35 m/s design speed (target: 2.7 W)</span></div>
+        <div><strong>2.6 W</strong><span>peak power, measured at 6.1 m/s</span></div>
+        <div><strong>52%</strong><span>of targeted Weibull-averaged power captured in the tested range</span></div>
+      </div>
+
+      <!-- FIGURE 1: CAD -->
+      <figure class="project-figure">
+        <div class="figure-slot">
+          <img src="img/wind_blade_CAD.png" alt="CAD model of the SD7003 turbine blade">
+        </div>
+        <figcaption>CAD model of the final blade: SD7003 airfoil, 6 in span, chord tapering from 1.8 in at the root to 0.56 in at the tip, with twist along the span.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Design process -->
+  <div class="inner_wrapper project-section" id="design">
+    <div class="container">
+      <h2>Design Process</h2>
+      <h6 class="project-intro">Choosing an airfoil, then sizing the blade around it.</h6>
+
+      <p>We compared three positively cambered airfoils (NACA 4412, SD7003, and Eppler 66) using
+        XFLR5 simulations at the low Reynolds numbers we expected in the wind tunnel (20,000 to 35,000). The SD7003 and
+        Eppler 66 had much higher lift-to-drag ratios than the NACA 4412. We picked the SD7003 because it performed more
+        consistently at lower angles of attack and across the range of Reynolds numbers. The simulations also gave the
+        angle of attack with the best lift-to-drag ratio, 7&deg;, which we held constant along the blade.</p>
+
+      <p>From there, we used optimum-rotor equations from blade element momentum theory, evaluated in a Python script at
+        21 stations along the blade, to set the chord and twist at each point. Before fabrication, we estimated torque and rpm
+        against the test setup's limits and ran a bending stress analysis for the worst-case 6.79 m/s wind speed.
+        The peak bending stress came out to 1.57 MPa against a material flexural strength of 55 to 58 MPa, a safety factor of
+        about 35.</p>
+
+      <!-- FIGURE 2: XFLR5 airfoil comparison -->
+      <figure class="project-figure">
+        <div class="figure-slot">
+          <img src="img/wind_blade_XFLR5.png" alt="XFLR5 CL/CD versus angle of attack for NACA 4412, SD7003, and Eppler 66">
+        </div>
+        <figcaption>XFLR5 lift-to-drag comparison of the three candidate airfoils. The SD7003 was chosen for its consistent performance at low angles of attack and across Reynolds numbers.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Testing summary -->
+  <div class="inner_wrapper project-section" id="testing">
+    <div class="container">
+      <h2>Testing Summary</h2>
+      <h6 class="project-intro">Wind tunnel power curves, tip speed ratio, and Weibull-weighted performance.</h6>
+
+      <p>We tested the printed rotor in the wind tunnel with a brake that loaded the rotor while we recorded rotation rate,
+        wind speed, brake torque, and power. Our first protocol, which swept wind speeds at fixed brake settings, stalled the
+        rotor before we could capture peak power. We revised it to hold wind speed fixed and step the brake torque instead,
+        which gave usable power curves from 5.1 to 6.1 m/s. From that data we calculated tip speed ratio, power
+        coefficient (C<sub>P</sub>), and the contribution of each wind speed to Weibull-averaged power.</p>
+
+      <p>The blade did not reach its design point. Power peaked at the lowest stable rotation rates, 1800 to 2300 rpm,
+        which corresponds to a tip speed ratio of about 7 rather than 5. We think this is because the SD7003 stalled
+        sooner at our low Reynolds numbers than the simulations predicted, with bearing friction adding to the load.
+        The main takeaway is that simulated airfoil data should be treated as an estimate rather than a guarantee, especially for
+        small rotors. A second iteration would design for a higher tip speed ratio and concentrate test points near the peak and stall point.</p>
+
+      <!-- FIGURE 3: CP vs TSR -->
+      <figure class="project-figure">
+        <!-- Replace the div below with:
+             <img src="img/wind_blade_graph.png" alt="Experimental power coefficient versus tip speed ratio at each wind speed"> -->
+        <div class="figure-slot">
+          <img src="img/wind_blade_graph.png" alt="Experimental power coefficient versus tip speed ratio at each wind speed">
+        </div>
+        <figcaption>Measured power coefficient versus tip speed ratio. Efficiency peaked near a tip speed ratio of 7 (C<sub>P</sub> = 0.19 at 6.1 m/s), above the design value of 5.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- My contribution -->
+  <div class="inner_wrapper project-section" id="contribution">
+    <div class="container">
+      <h2>My Contribution</h2>
+
+      <p>I modeled the blade in CAD and ran the XFLR5 simulations used to compare airfoils and select the SD7003 and its 7&deg;
+        design angle of attack. I also defined the performance assessment requirements: the five metrics and targets we used to judge the design
+        (power at the design wind speed, power coefficient versus wind speed, optimal tip speed ratio, Weibull-averaged power,
+        and operating limits). Finally, I helped with the blade dimension calculations alongside my teammates.</p>
+
+      <div class="report-link">
+        <a href="pdf/MAE_4272_Final_Design_Report.pdf" target="_blank" class="read_more2">Read the full design report (PDF)</a>
+      </div>
+      <div class="report-link">
+        <a href="index.html#Portfolio">Back to all projects</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- Footer (same as index.html) -->
+<footer class="footer_wrapper" id="contact">
+  <div class="container">
+    <section class="page_section contact">
+      <div class="contact_section">
+        <h2>Thank You</h2>
+        <h6>For any questions or inquiries, please contact me.</h6>
+      </div>
+      <div class="row">
+        <div class="col-lg-4">
+          <div class="contact_info">
+            <div class="detail">
+              <h4>Hugo Larios</h4>
+              <p>311 Alice Cook House, 709 University Avenue, Ithaca, NY, USA</p>
+            </div>
+            <div class="detail">
+              <h4>Call Me</h4>
+              <p>+1(702) 485-7040</p>
+            </div>
+            <div class="detail">
+              <h4>Email</h4>
+              <p><a href="mailto:hdl45@cornell.edu">hdl45@cornell.edu</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="container">
+    <div class="footer_bottom"><span>Copyright &copy; 2026, Hugo Larios. </span></div>
+  </div>
+</footer>
+
+<script type="text/javascript" src="js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="js/bootstrap.min.js"></script>
+<script type="text/javascript" src="js/jquery-scrolltofixed.js"></script>
+<script type="text/javascript" src="js/wow.js"></script>
+<script type="text/javascript">
+  // Minimal setup (custom.js is skipped because it targets index.html-only elements like the portfolio grid)
+  $(function () {
+    $('#header_wrapper').scrollToFixed();
+    new WOW().init();
+  });
+</script>
+
+</body>
+</html>
